@@ -108,15 +108,27 @@ lib/
 
 ### 📸 Screenshots
 
-(Add screenshots)
+<img width="977" height="627" alt="calci-app1" src="https://github.com/user-attachments/assets/f900de2b-6bd9-4be0-ba63-06748e8670e6" />
 
+<img width="977" height="627" alt="calci-app2" src="https://github.com/user-attachments/assets/94fd0408-1752-4d71-924a-25b15e23b612" />
+
+<img width="977" height="627" alt="calci-app3" src="https://github.com/user-attachments/assets/ee0a2fae-6869-41fb-a897-a226b6d91519" />
+
+<img width="977" height="627" alt="calci-app4" src="https://github.com/user-attachments/assets/a109a545-a3ea-47c5-a97e-0b19cf7caa56" />
 
 ## 📄 License
 
 This project is licensed under the MIT License.
 
-## 🎉 Acknowledgments
+## 👨‍💻 Author
 
-Built with ❤️ as a Flutter learning project
+**Keerthana** - *Flutter Developer*
+
+- Email: keerthana010804@gmail.com
+
+**⭐ This project was built as part of my Flutter learning journey.**
+**⭐ If you like this project, please give it a star on GitHub!**
+
+Made with ❤️ using Flutter
 
 
