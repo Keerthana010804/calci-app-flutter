@@ -1,4 +1,4 @@
-# 🧮 Calculator App
+# 🧮 QuickSum - Calculator App
 
 A simple and responsive Calculator App built using Flutter as a learning project.
 This app supports basic, scientific, and memory calculations with a clean UI and dark mode support.
